@@ -6,7 +6,7 @@
    
 </head>
 <body>
-    <h1>AtliQ Motors - EV Sales and Infrastructure Analysis</h1>
+    <h1>EV Market Expansion: Competitive Intelligence & Strategic Insights</h1>
     <p>
         This project, part of the <strong>Codebasics Resume Challenge</strong>, provides an in-depth analysis of electric vehicle (EV) sales, market penetration, and charging infrastructure across India. Using <strong>Power BI</strong> and <strong>DAX Measures</strong>, the analysis sheds light on the performance of different states, key EV manufacturers, and the infrastructure development crucial to EV adoption. These insights can guide AtliQ Motors in making data-driven strategic decisions.
     </p>
