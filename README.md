@@ -3,90 +3,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   
 </head>
 <body>
-    <h1>EV Market Expansion: Competitive Intelligence & Strategic Insights</h1>
+    <h1>Fuel & Retail Business Intelligence: Multi-Unit Performance Analysis</h1>
     <p>
-        This project, part of the <strong>Codebasics Resume Challenge</strong>, provides an in-depth analysis of electric vehicle (EV) sales, market penetration, and charging infrastructure across India. Using <strong>Power BI</strong> and <strong>DAX Measures</strong>, the analysis sheds light on the performance of different states, key EV manufacturers, and the infrastructure development crucial to EV adoption. These insights can guide AtliQ Motors in making data-driven strategic decisions.
+        This project provides a comprehensive analysis of <strong>fuel distribution</strong> and <strong>retail operations</strong>, tracking <strong>₹49.76bn in combined revenue</strong> and <strong>₹3.89bn in profit</strong> across multiple cities and regions. Using <strong>Power BI</strong> and <strong>DAX Measures</strong>, the analysis delivers insights into revenue drivers, regional performance, payment trends, and category profitability. These insights enable leadership to make data-driven strategic decisions for resource allocation, pricing optimization, and business growth.
     </p>
 
- <h2>1. State-Wise EV Sales Analysis</h2>
+ <h2>1. Fuel Business Insights — Reliance</h2>
     <p>
-        The state-wise analysis breaks down total EV sales by state, highlighting the top regions driving the growth of electric mobility in India. It also offers insights into the dominance of the two-wheeler category and the importance of affordable, eco-friendly transportation.
+        The fuel business analysis examines operational performance across fuel types, payment modes, and regional contributions. It highlights capacity utilization, pricing strategies, and top-performing stations to guide inventory management and expansion planning.
     </p>
     <ul>
-        <li><strong>Karnataka:</strong> With 313K EV sales, Karnataka is a top performer, with a significant 82% of sales coming from the two-wheeler segment.</li>
-        <li><strong>Uttar Pradesh:</strong> Uttar Pradesh recorded 267K EV sales, showing immense growth potential, especially in the two-wheeler market.</li>
-        <li><strong>Delhi:</strong> Known for early adoption of EVs, Delhi achieved 107K EV sales in 2022, driven by strong policy support for sustainable transportation.</li>
+        <li><strong>Total Revenue:</strong> ₹48.09bn from 495.85M liters sold across 5 cities</li>
+        <li><strong>Profit:</strong> ₹3.71bn with a 7.7% profit margin</li>
+        <li><strong>Top Fuel Type:</strong> Petrol leads with 224.87M liters (45.4% of volume), generating ₹23.5bn in revenue</li>
+        <li><strong>Payment Dominance:</strong> UPI accounts for 42.1% of fuel revenue, followed by Cash (33.86%) and Card (24.05%)</li>
+        <li><strong>Top Region:</strong> South region contributes 37.67% of total fuel profit</li>
+        <li><strong>Capacity Utilization:</strong> Consistent at 77.91% average across all stations</li>
+        <li><strong>Top Cities:</strong> Mumbai and Delhi lead with ₹10.6bn revenue each</li>
     </ul>
     <p>
-        This analysis allows us to see which states are embracing EVs and what categories of vehicles are most popular in each region.
+        This analysis identifies high-performing regions, payment trends, and fuel types to optimize pricing and resource allocation strategies.
     </p>
-    <!-- Insert State-Wise Analysis Dashboard Image -->
-    <img src="https://drive.google.com/uc?export=view&id=1VzIsWO6MBSOMizqtJ2ZAsWnEu_Nwku_c" alt="State-Wise EV Sales Analysis">
+    <img src="https://drive.google.com/uc?export=view&id=19A8v4FzdEn4pNisg0FuxTREnjgZtjQCa" alt="Fuel Business Insights — Regional Performance Analysis">
+    <h2>2. Fuel Regional & Station Performance</h2>
+    <p>
+        The regional performance analysis examines how different areas contribute to overall fuel profitability. It also evaluates individual station efficiency and monthly capacity utilization trends to identify underperforming stations and expansion opportunities.
+    </p>
+    <ul>
+        <li><strong>South Region:</strong> Leading profit contributor at 37.67% (₹1.4bn)</li>
+        <li><strong>West Region:</strong> Contributes 21.37% of profit (₹0.79bn)</li>
+        <li><strong>North & East Regions:</strong> Both contribute ~21% each, showing balanced regional performance</li>
+        <li><strong>Station Efficiency:</strong> Top station (FS221) generates ₹1.53bn in revenue</li>
+        <li><strong>Monthly Trends:</strong> Revenue grew steadily from ₹6.3bn (Feb) to ₹8.6bn (May)</li>
+        <li><strong>City Performance:</strong> Delhi shows highest capacity utilization at 60.55%, followed by Hyderabad at 58.07%</li>
+    </ul>
+    <p>
+        This analysis helps prioritize infrastructure investments and targeted marketing campaigns in high-profit regions.
+    </p>
+    <img src="https://drive.google.com/uc?export=view&id=1lw0AoHDUEiuTpCc7Xn0Dis0ZK-Zk1_sd" alt="Fuel Business Insights — Advanced Analytics & Trends">
 
-<h2>2. Maker-Wise Analysis</h2>
+ <h2>3. Retail Business Insights — JioMart</h2>
     <p>
-        The maker-wise analysis focuses on the performance of leading EV manufacturers in India, examining their market share, growth trends, and overall sales. The section highlights key players like Ola Electric, TVS, Ather, and Bajaj, giving insights into their market positioning.
+        The retail business analysis focuses on category performance, channel effectiveness, and manager-level profitability. It tracks revenue, profit margins, return rates, and customer purchasing behavior to guide inventory decisions and promotional strategies.
     </p>
     <ul>
-        <li><strong>Ola Electric:</strong> Ola Electric has emerged as the market leader, capturing a market share of 23.69% with 489K EV sales.</li>
-        <li><strong>TVS:</strong> With 273K sales and a market share of 13.19%, TVS is a strong contender, particularly in the two-wheeler segment.</li>
-        <li><strong>Ather:</strong> Ather focuses on the premium two-wheeler market, holding a 9.90% market share with 204K sales.</li>
+        <li><strong>Total Revenue:</strong> ₹777.61M from 1.3M units sold</li>
+        <li><strong>Profit:</strong> ₹86.20M with an 11.1% profit margin</li>
+        <li><strong>Top Category:</strong> Electronics dominates with ₹594.61M (76.4% of retail revenue)</li>
+        <li><strong>Channel Split:</strong> Offline drives 59.1% (₹459.47M), Online contributes 40.9% (₹318.14M)</li>
+        <li><strong>Average Order Value:</strong> ₹55.09K with a low 3% return rate</li>
+        <li><strong>Top Manager:</strong> Ankit leads with ₹73.70M revenue and ₹8.07M profit</li>
+        <li><strong>Basket Growth:</strong> Average basket size increased 12.4% from ₹2,770 (Feb) to ₹3,114 (Jun)</li>
     </ul>
     <p>
-        This analysis highlights the competitive landscape among EV makers and identifies growth opportunities for AtliQ Motors in various market segments.
+        This analysis highlights high-margin categories and effective sales channels, enabling targeted promotions and inventory optimization.
     </p>
-    <!-- Insert Maker-Wise Analysis Dashboard Image -->
-    <img src="https://drive.google.com/uc?export=view&id=1TYYRbxSiufu0VoT3YyJuiZZbx6ZIUOJN" alt="Maker-Wise EV Sales Analysis">
+    <img src="https://drive.google.com/uc?export=view&id=1OfpxJPxZ7ftW9Lxm0L0LfC1bVVSTS_db" alt="Retail Business Insights — Manager & Regional Performance">
 
- <h2>3. Infrastructure-Wise Analysis</h2>
+ <h2>4. Retail Category & Channel Performance</h2>
     <p>
-        The infrastructure-wise analysis looks at the availability and utilization of public charging stations (PCS) across different states. The efficiency of these stations, measured in sales per station, offers insights into how well the infrastructure supports the growing number of EVs.
+        This dashboard provides a deeper dive into retail category contributions, channel distribution, and category-wise return rates. It helps identify the most profitable product lines and optimal sales channels for inventory planning.
     </p>
     <ul>
-        <li><strong>Maharashtra:</strong> With 3,079 charging stations, Maharashtra is leading in building EV infrastructure, ensuring convenient access for EV owners.</li>
-        <li><strong>Karnataka:</strong> Karnataka, with 1,041 charging stations, demonstrates high utilization, with around 1.98K sales per station.</li>
-        <li><strong>Gujarat:</strong> Gujarat is also highly efficient, with approximately 4.34K sales per charging station, showing that its infrastructure is effectively supporting EV sales.</li>
+        <li><strong>Electronics Category:</strong> Dominates with ₹594.61M revenue (76.4% share)</li>
+        <li><strong>Channel Performance:</strong> Offline leads with ₹459.47M (59.1%), Online at ₹318.14M (40.9%)</li>
+        <li><strong>Return Rate Analysis:</strong> Electronics shows 3% return rate despite being the highest revenue generator</li>
+        <li><strong>Category Trends:</strong> Monthly retail revenue shows seasonality with peak in January (₹162.6M) and decline towards June (₹104.8M)</li>
+        <li><strong>Payment Method:</strong> 100% UPI tracked transactions across retail operations</li>
     </ul>
     <p>
-        This analysis highlights the importance of continued infrastructure development to match the growing demand for EVs.
+        This analysis enables strategic decisions around product mix, inventory allocation, and channel investment priorities.
     </p>
-    <!-- Insert Infrastructure-Wise Analysis Dashboard Image -->
-    <img src="https://drive.google.com/uc?export=view&id=1lD2GOnMQnkHpniszoxmNxhxHMGifBOz0" alt="Infrastructure-Wise EV Analysis">
+    <img src="https://drive.google.com/uc?export=view&id=1vwGeO4zyzHr1yA__lPaP2Gsbix-WU33t" alt="Retail Business Insights — Category & Channel Performance">
 
-  <h2>4. State-Wise Comparison</h2>
+  <h2>5. Executive Overview — Combined Performance</h2>
     <p>
-        The state-wise comparison provides a side-by-side view of EV sales and charging infrastructure across major states. It compares the total number of EVs sold, charging station availability, and market penetration rates, offering a holistic understanding of each state's contribution to the EV ecosystem.
+        The executive overview provides a unified view of fuel and retail operations, tracking monthly revenue trends, regional profitability, and year-to-date (YTD) performance. It enables leadership to monitor overall business health and make strategic decisions.
     </p>
     <ul>
-        <li><strong>Karnataka:</strong> Leading in both sales (313K) and charging stations (1,041), with a market penetration rate of 7.84%.</li>
-        <li><strong>Delhi:</strong> Showing strong infrastructure support with 1,886 charging stations and 107K EV sales, Delhi maintains a penetration rate of 6.76%.</li>
-        <li><strong>Maharashtra:</strong> With 396K EV sales and 3,079 charging stations, Maharashtra is poised for significant growth, with a penetration rate of 6.49%.</li>
+        <li><strong>Total Revenue:</strong> ₹49.76bn across both business units</li>
+        <li><strong>Total Profit:</strong> ₹3.89bn with an average 7.8% profit margin</li>
+        <li><strong>Revenue Split:</strong> Fuel contributes 96.8% (₹48.09bn), Retail 1.6% (₹777.61M)</li>
+        <li><strong>Top Cities:</strong> Mumbai (₹10.6bn), Delhi (₹10.6bn), and Chennai (₹9.9bn) lead revenue</li>
+        <li><strong>Monthly Trends:</strong> Profit margin remained stable at ~7.7-7.9% over 6 months</li>
+        <li><strong>Regional Leaders:</strong> South region dominates fuel profit, while Mumbai and Delhi drive retail sales</li>
     </ul>
     <p>
-        This comparison offers actionable insights into how states are performing relative to one another, helping AtliQ Motors identify potential markets for future expansion.
+        This dashboard provides leadership with a single source of truth for performance tracking and strategic planning.
     </p>
-    <!-- Insert State-Wise Comparison Dashboard Image -->
-    <img src="https://drive.google.com/uc?export=view&id=1jcxY5YQMpDhesdF9fmrTAVHF9GW7fkg0" alt="State wise comparison">
-    
- <h2>Tools & Techniques Used</h2>
+    <img src="https://drive.google.com/uc?export=view&id=12oB7YlroYXkRN_QIdTQSz7ZRu7Z3G-C3" alt="Executive Overview — Combined Business Performance">
+
+   <h2>Tools & Techniques Used</h2>
     <p>
         The following tools and methods were used for the analysis:
     </p>
     <ul>
-        <li><strong>Power BI:</strong> Created dynamic and interactive dashboards to visualize EV sales and infrastructure trends.</li>
-        <li><strong>DAX Measures:</strong> Used for calculating sales growth, market share, and sales per charging station metrics.</li>
-        <li><strong>Data Cleaning & Transformation:</strong> Processed raw datasets to derive accurate insights on EV sales and infrastructure development.</li>
+        <li><strong>Power BI:</strong> Created interactive dashboards with drill-down capabilities and cross-filtering</li>
+        <li><strong>Power Query:</strong> Cleaned and transformed raw data from multiple sources</li>
+        <li><strong>DAX Measures:</strong> Calculated profit margins, YTD performance, regional contributions, and growth rates</li>
+        <li><strong>SQL:</strong> Extracted and preprocessed data from operational databases</li>
+        <li><strong>Data Modeling:</strong> Established relationships between fuel, retail, geography, and time dimensions</li>
     </ul>
 
   <h2>Conclusion</h2>
     <p>
-        This project offers AtliQ Motors a data-driven roadmap to navigate India's growing EV market. By understanding regional trends, manufacturer performance, and infrastructure needs, AtliQ Motors can strategically position itself for growth in the EV industry. 
+        This project offers leadership a comprehensive, data-driven view of fuel and retail operations. By understanding regional performance, payment trends, category profitability, and manager effectiveness, the business can strategically allocate resources, optimize pricing, and drive growth across both units. The unified executive dashboard ensures all stakeholders have access to real-time insights for faster, smarter decision-making.
+    </p>
+    
+  <hr>
+   <h3>📧 Contact</h3>
+    <p>
+        <strong>Amit Yadav</strong><br>
+        Data Analyst | Business Intelligence Specialist<br><br>
+        <strong>Email:</strong> amityadav10x@gmail.com<br>
+        <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/yadavamit10x">linkedin.com/in/yadavamit10x</a><br>
+        <strong>Portfolio:</strong> <a href="https://amityadav10x.github.io/Portfolio_Website/">amityadav10x.github.io/Portfolio_Website</a><br>
+        <strong>GitHub:</strong> <a href="https://github.com/Amityadav10x">github.com/Amityadav10x</a>
     </p>
 </body>
 </html>
+
 
   
   
